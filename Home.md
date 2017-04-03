@@ -6,4 +6,4 @@ Welcome to the Examples wiki!
 2. Second note
 
 Link to child pages:
-[Child Page](ChapterA\Child-Page)
+[Child Page](Child-Page)
