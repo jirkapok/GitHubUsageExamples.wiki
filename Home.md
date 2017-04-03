@@ -4,3 +4,6 @@ Welcome to the Examples wiki!
 ## Header 2
 1. First note
 2. Second note
+
+Link to child pages:
+[Child Page](Child-Page)
